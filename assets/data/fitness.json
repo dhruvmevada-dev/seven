@@ -1,0 +1,53 @@
+{
+  "pillar": "fitness",
+  "tasks": [
+    {
+      "id": "fit_t1",
+      "title": "Upper body strength session",
+      "description": "45 min compound lifts + 10 min core",
+      "isCompleted": false,
+      "priority": "high",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    },
+    {
+      "id": "fit_t2",
+      "title": "Plan next week's cardio split",
+      "description": "Zone 2 run on Tue/Thu, intervals on Sat",
+      "isCompleted": true,
+      "priority": "medium",
+      "dueDate": null,
+      "createdAt": "2026-12-13T18:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "fit_h1",
+      "title": "10,000 steps daily",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 5,
+      "createdAt": "2026-12-10T08:00:00.000"
+    },
+    {
+      "id": "fit_h2",
+      "title": "10 min morning mobility",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 3,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "fit_n1",
+      "title": "Progressive Overload Log",
+      "content": "Focus on controlled eccentric tempo (3s down) and increase weight only when all target reps feel clean.",
+      "tags": ["strength", "form"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

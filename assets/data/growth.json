@@ -1,0 +1,35 @@
+{
+  "pillar": "growth",
+  "tasks": [
+    {
+      "id": "grw_t1",
+      "title": "Monthly financial & goal review",
+      "description": "Review savings rate, investments, and Q1 milestones",
+      "isCompleted": false,
+      "priority": "high",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "grw_h1",
+      "title": "Read 20 pages non-fiction",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 6,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "grw_n1",
+      "title": "Compounding Principles",
+      "content": "Small 1% daily improvements in health, skill, and capital compound dramatically over 12 months.",
+      "tags": ["goals", "reading"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

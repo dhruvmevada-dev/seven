@@ -1,0 +1,44 @@
+{
+  "pillar": "mindset",
+  "tasks": [
+    {
+      "id": "min_t1",
+      "title": "Weekly reflection & reset",
+      "description": "Write 3 wins and 1 lesson from this week",
+      "isCompleted": false,
+      "priority": "high",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "min_h1",
+      "title": "10 min mindfulness / breathwork",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 10,
+      "createdAt": "2026-12-10T08:00:00.000"
+    },
+    {
+      "id": "min_h2",
+      "title": "Gratitude journal (3 items)",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 5,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "min_n1",
+      "title": "Core Reminders",
+      "content": "Control the controllables. Clarity comes from action, not overthinking.",
+      "tags": ["stoicism", "calm"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

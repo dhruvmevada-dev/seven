@@ -1,0 +1,44 @@
+{
+  "pillar": "nutrition",
+  "tasks": [
+    {
+      "id": "nut_t1",
+      "title": "Prep high-protein lunches for 3 days",
+      "description": "Grilled chicken, quinoa, roasted greens",
+      "isCompleted": false,
+      "priority": "high",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "nut_h1",
+      "title": "Drink 3L water",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 7,
+      "createdAt": "2026-12-10T08:00:00.000"
+    },
+    {
+      "id": "nut_h2",
+      "title": "Whole foods 80%+ of meals",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 4,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "nut_n1",
+      "title": "Daily Macro Targets",
+      "content": "Aim for ~1.8g protein per kg bodyweight, plenty of fiber, and minimal added sugars after dinner.",
+      "tags": ["macros", "hydration"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

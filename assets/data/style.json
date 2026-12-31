@@ -1,0 +1,44 @@
+{
+  "pillar": "style",
+  "tasks": [
+    {
+      "id": "sty_t1",
+      "title": "Organize capsule wardrobe",
+      "description": "Sort neutrals and donate unworn pieces",
+      "isCompleted": false,
+      "priority": "medium",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "sty_h1",
+      "title": "Lay out outfit the night before",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 4,
+      "createdAt": "2026-12-10T08:00:00.000"
+    },
+    {
+      "id": "sty_h2",
+      "title": "Evening skincare routine",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 9,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "sty_n1",
+      "title": "Fit & Palette Principles",
+      "content": "Prioritize clean tailoring, breathable natural fabrics, and a cohesive palette of charcoal, cream, olive, and navy.",
+      "tags": ["wardrobe", "grooming"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

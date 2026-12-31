@@ -1,0 +1,35 @@
+{
+  "pillar": "social",
+  "tasks": [
+    {
+      "id": "soc_t1",
+      "title": "Schedule coffee catch-up with a friend",
+      "description": "Reach out to someone I haven't spoken to this month",
+      "isCompleted": false,
+      "priority": "medium",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "soc_h1",
+      "title": "Send one thoughtful message",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 6,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "soc_n1",
+      "title": "Active Listening",
+      "content": "Ask curious follow-up questions, put the phone away during conversations, and remember small details people share.",
+      "tags": ["relationships"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}

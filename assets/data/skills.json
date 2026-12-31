@@ -1,0 +1,35 @@
+{
+  "pillar": "skills",
+  "tasks": [
+    {
+      "id": "skl_t1",
+      "title": "Build a small weekend prototype",
+      "description": "Ship one focused feature from scratch",
+      "isCompleted": false,
+      "priority": "high",
+      "dueDate": null,
+      "createdAt": "2026-12-14T08:00:00.000"
+    }
+  ],
+  "habits": [
+    {
+      "id": "skl_h1",
+      "title": "45 min deep-work deliberate practice",
+      "frequency": "daily",
+      "targetPerPeriod": 1,
+      "completedDates": [],
+      "bestStreak": 8,
+      "createdAt": "2026-12-10T08:00:00.000"
+    }
+  ],
+  "notes": [
+    {
+      "id": "skl_n1",
+      "title": "Learning Stack",
+      "content": "Learn by building: read docs briefly, implement immediately, then review edge cases and refactor.",
+      "tags": ["coding", "craft"],
+      "isPinned": true,
+      "updatedAt": "2026-12-14T08:00:00.000"
+    }
+  ]
+}
